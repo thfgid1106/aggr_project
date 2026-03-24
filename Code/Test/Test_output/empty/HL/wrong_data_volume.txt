@@ -1,0 +1,13 @@
+Total: 140
+Right: 140
+Wrong: 0
+Acc: 100.00%
+Total: 140
+Right: 140
+Wrong: 0
+Acc: 100.00%
+D:\HS\Project\2025\Asia_dump\Code\data\HL\volume\251112\split\test\80p\198_178_1033_597_80p (71)_contrast_p20.jpg	label: 80p	Pred: 70p (67.87%)	All: {'70p': '67.87%', '80p': '31.93%', '90p': '0.20%'}
+Total: 334
+Right: 333
+Wrong: 1
+Acc: 99.70%

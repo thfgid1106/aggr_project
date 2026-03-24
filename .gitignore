@@ -1,0 +1,45 @@
+# 모델
+*.pt
+*.pth
+*.onnx
+*.h5
+Code/train_outputs/
+Code/models/
+Code/train_data/
+
+Code_nyj/
+Code/SH_AGGR_CLSF/
+
+# 데이터
+*.jpg
+*.png
+*.mp4
+*.avi
+data/
+
+# 결과
+output/
+results/
+
+# 환경
+venv/
+env/
+__pycache__/
+
+# PyInstaller
+build/
+dist/
+dist_*/
+
+# IDE
+.vscode/
+.idea/
+
+# YOLO 결과
+runs/
+
+# 기타
+*.log
+
+# 자료
+Document/

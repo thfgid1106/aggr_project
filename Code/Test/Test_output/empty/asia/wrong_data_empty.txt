@@ -1,0 +1,3 @@
+20260107051017_06로6950_CAM_2.jpg	label:97under	Pred:100.0% 97over
+20260204102507_경기06초7773_CAM_2.jpg	label:97over	Pred:93.5% 97under
+20260205105410_경기06초6596_CAM_2.jpg	label:97over	Pred:91.8% 97under

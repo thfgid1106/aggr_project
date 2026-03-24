@@ -1,0 +1,6 @@
+C:\Users\thfgi\Desktop\test\empty\KakaoTalk_20260323_164624897.png	label: empty	Pred: sand (99.78%)	All: {'25mm': '0.22%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.78%'}
+C:\Users\thfgi\Desktop\test\sand\KakaoTalk_20260323_164025391.png	Crop None
+Total: 1
+Right: 0
+Wrong: 1
+Acc: 0.00%

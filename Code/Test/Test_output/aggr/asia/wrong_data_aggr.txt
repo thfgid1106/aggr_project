@@ -1,0 +1,153 @@
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251205050807_충북06도7233_CAM_2.jpg	label: 25mm	Pred: sand (97.60%)	All: {'25mm': '0.43%', 'cover': '0.04%', 'empty': '1.93%', 'sand': '97.60%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251205071727_006가6758_CAM_2.jpg	label: 25mm	Pred: sand (99.86%)	All: {'25mm': '0.14%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.86%'}
+Total: 6
+Right: 4
+Wrong: 2
+Acc: 66.67%
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212065605_006다9810_CAM_2.jpg	label: 25mm	Pred: sand (99.83%)	All: {'25mm': '0.17%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.83%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212071607_006가1188_CAM_2.jpg	label: 25mm	Pred: sand (98.80%)	All: {'25mm': '1.20%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '98.80%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251215065203_006가1184_CAM_2.jpg	label: 25mm	Pred: sand (100.00%)	All: {'25mm': '0.00%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '100.00%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\sand\20251215065042_006마9899_CAM_2.jpg	label: sand	Pred: empty (99.88%)	All: {'25mm': '0.00%', 'cover': '0.06%', 'empty': '99.88%', 'sand': '0.06%'}
+Total: 5
+Right: 1
+Wrong: 4
+Acc: 20.00%
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212065605_006다9810_CAM_2.jpg	label: 25mm	Pred: sand (99.87%)	All: {'25mm': '0.13%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.87%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212071607_006가1188_CAM_2.jpg	label: 25mm	Pred: sand (99.88%)	All: {'25mm': '0.12%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.88%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251215065203_006가1184_CAM_2.jpg	label: 25mm	Pred: sand (99.97%)	All: {'25mm': '0.03%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.97%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\sand\20251215065042_006마9899_CAM_2.jpg	label: sand	Pred: empty (99.89%)	All: {'25mm': '0.00%', 'cover': '0.01%', 'empty': '99.89%', 'sand': '0.10%'}
+Total: 5
+Right: 1
+Wrong: 4
+Acc: 20.00%
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212065605_006다9810_CAM_2.jpg	label: 25mm	Pred: sand (99.28%)	All: {'25mm': '0.72%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.28%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212071607_006가1188_CAM_2.jpg	label: 25mm	Pred: sand (99.87%)	All: {'25mm': '0.13%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.87%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251215065203_006가1184_CAM_2.jpg	label: 25mm	Pred: sand (99.98%)	All: {'25mm': '0.02%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.98%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\sand\20251215065042_006마9899_CAM_2.jpg	label: sand	Pred: empty (99.68%)	All: {'25mm': '0.00%', 'cover': '0.07%', 'empty': '99.68%', 'sand': '0.25%'}
+Total: 5
+Right: 1
+Wrong: 4
+Acc: 20.00%
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212065605_006다9810_CAM_2.jpg	label: 25mm	Pred: sand (99.33%)	All: {'25mm': '0.67%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.33%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212071607_006가1188_CAM_2.jpg	label: 25mm	Pred: sand (99.98%)	All: {'25mm': '0.02%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.98%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251215065203_006가1184_CAM_2.jpg	label: 25mm	Pred: sand (94.75%)	All: {'25mm': '5.25%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '94.75%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\sand\20251215065042_006마9899_CAM_2.jpg	label: sand	Pred: empty (99.49%)	All: {'25mm': '0.00%', 'cover': '0.00%', 'empty': '99.49%', 'sand': '0.51%'}
+Total: 5
+Right: 1
+Wrong: 4
+Acc: 20.00%
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212065605_006다9810_CAM_2.jpg	label: 25mm	Pred: sand (99.93%)	All: {'25mm': '0.07%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.93%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212071607_006가1188_CAM_2.jpg	label: 25mm	Pred: sand (99.60%)	All: {'25mm': '0.40%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.60%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251215065203_006가1184_CAM_2.jpg	label: 25mm	Pred: sand (100.00%)	All: {'25mm': '0.00%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '100.00%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\sand\20251215065042_006마9899_CAM_2.jpg	label: sand	Pred: empty (98.85%)	All: {'25mm': '0.00%', 'cover': '0.00%', 'empty': '98.85%', 'sand': '1.15%'}
+Total: 5
+Right: 1
+Wrong: 4
+Acc: 20.00%
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212065605_006다9810_CAM_2.jpg	label: 25mm	Pred: sand (99.99%)	All: {'25mm': '0.01%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.99%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212071607_006가1188_CAM_2.jpg	label: 25mm	Pred: sand (99.95%)	All: {'25mm': '0.05%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.95%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251215065203_006가1184_CAM_2.jpg	label: 25mm	Pred: sand (99.97%)	All: {'25mm': '0.03%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.97%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\sand\20251215065042_006마9899_CAM_2.jpg	label: sand	Pred: empty (99.47%)	All: {'25mm': '0.00%', 'cover': '0.00%', 'empty': '99.47%', 'sand': '0.53%'}
+Total: 5
+Right: 1
+Wrong: 4
+Acc: 20.00%
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212065605_006다9810_CAM_2.jpg	label: 25mm	Pred: sand (99.99%)	All: {'25mm': '0.01%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.99%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251212071607_006가1188_CAM_2.jpg	label: 25mm	Pred: sand (99.95%)	All: {'25mm': '0.05%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.95%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251215065203_006가1184_CAM_2.jpg	label: 25mm	Pred: sand (99.97%)	All: {'25mm': '0.03%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.97%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20251231115201_경기06코5618_CAM_2.jpg	label: 25mm	Pred: sand (98.83%)	All: {'25mm': '1.17%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '98.83%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20260102073136_006가1185_CAM_2.jpg	label: 25mm	Pred: sand (99.55%)	All: {'25mm': '0.45%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.55%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20260102073533_006가3761_CAM_2.jpg	label: 25mm	Pred: sand (100.00%)	All: {'25mm': '0.00%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '100.00%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20260102074121_006라6300_CAM_2.jpg	label: 25mm	Pred: empty (91.17%)	All: {'25mm': '0.06%', 'cover': '1.59%', 'empty': '91.17%', 'sand': '7.17%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20260106064605_006가3760_CAM_2.jpg	label: 25mm	Pred: sand (99.96%)	All: {'25mm': '0.04%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.96%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\sand\20251215065042_006마9899_CAM_2.jpg	label: sand	Pred: empty (99.47%)	All: {'25mm': '0.00%', 'cover': '0.00%', 'empty': '99.47%', 'sand': '0.53%'}
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\sand\20251231071823_006가3760_CAM_2.jpg	label: sand	Pred: 25mm (99.94%)	All: {'25mm': '99.94%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '0.06%'}
+Total: 13
+Right: 3
+Wrong: 10
+Acc: 23.08%
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\211_233_928_718_25mm (1011)_bright_p5.jpg	label: 25mm	Pred: sand (62.04%)	All: {'25mm': '37.96%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '62.04%'}
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\363_185_981_718_25mm (1841).jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\389_181_960_591_25mm (748)_bright_n5.jpg	label: 25mm	Pred: sand (86.32%)	All: {'25mm': '13.68%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '86.32%'}
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\449_206_1059_678_25mm (754)_flip.jpg	label: 25mm	Pred: sand (99.99%)	All: {'25mm': '0.01%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '99.99%'}
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\520_147_980_438_25mm (2029)_bright_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\529_137_980_431_25mm (1875)_contrast_p5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\530_165_1057_517_25mm (7)_bright_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\530_165_1057_517_25mm (7)_contrast_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\530_165_1057_517_25mm (7)_contrast_p5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\531_144_980_428_25mm (1574)_contrast_p5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\551_145_995_434_25mm (2142)_noise.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\558_141_978_419_25mm (2099)_noise.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\116_228_970_720_empty (30)_contrast_p5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\145_179_1031_719_empty (26).jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\145_179_1031_719_empty (26)_bright_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\145_205_1027_720_empty (31)_flip.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\206_227_1052_713_empty (11).jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\315_230_1057_719_empty (39)_flip.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\657_144_1116_459_empty (28)_contrast_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\98_260_987_720_empty (38)_contrast_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\sand\168_225_903_720_sand (2381)_contrast_p5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\sand\168_225_903_720_sand (2381)_noise.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\sand\324_207_951_680_sand (1223)_bright_n5.jpg	label: sand	Pred: 25mm (99.80%)	All: {'25mm': '99.80%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '0.20%'}
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\sand\324_207_951_680_sand (1223)_bright_p5.jpg	label: sand	Pred: 25mm (99.59%)	All: {'25mm': '99.59%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '0.41%'}
+Total: 3770
+Right: 3765
+Wrong: 5
+Acc: 99.87%
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\279_222_951_720_25mm (646)_contrast_n5.jpg	label: 25mm	Pred: sand (96.88%)	All: {'25mm': '3.12%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '96.88%'}
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\363_185_981_718_25mm (1841).jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\520_147_980_438_25mm (2029)_bright_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\529_137_980_431_25mm (1875)_contrast_p5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\530_165_1057_517_25mm (7)_bright_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\530_165_1057_517_25mm (7)_contrast_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\530_165_1057_517_25mm (7)_contrast_p5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\531_144_980_428_25mm (1574)_contrast_p5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\551_145_995_434_25mm (2142)_noise.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\25mm\558_141_978_419_25mm (2099)_noise.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\116_228_970_720_empty (30)_contrast_p5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\145_179_1031_719_empty (26).jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\145_179_1031_719_empty (26)_bright_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\145_205_1027_720_empty (31)_flip.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\206_227_1052_713_empty (11).jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\315_230_1057_719_empty (39)_flip.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\657_144_1116_459_empty (28)_contrast_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\empty\98_260_987_720_empty (38)_contrast_n5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\sand\168_225_903_720_sand (2381)_contrast_p5.jpg	Crop None
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251113\split\test\sand\168_225_903_720_sand (2381)_noise.jpg	Crop None
+Total: 3770
+Right: 3769
+Wrong: 1
+Acc: 99.97%
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251103\split\test\empty\206_227_1052_713_empty (11).jpg	Crop None
+Total: 101
+Right: 101
+Wrong: 0
+Acc: 100.00%
+D:\HS\Project\2025\Asia_dump\Code\data\aggr\251103\split\test\empty\206_227_1052_713_empty (11).jpg	Crop None
+Total: 101
+Right: 101
+Wrong: 0
+Acc: 100.00%
+Total: 2
+Right: 2
+Wrong: 0
+Acc: 100.00%
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\25mm\20260119071436_006가3761_CAM_2.jpg	label: 25mm	Pred: sand (94.02%)	All: {'25mm': '5.98%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '94.02%'}
+Total: 1
+Right: 0
+Wrong: 1
+Acc: 0.00%
+D:\HS\Project\2025\Asia_dump\Code\train_data\test\sand\20260128141502_006라7313_CAM_2.jpg	label: sand	Pred: 25mm (85.10%)	All: {'25mm': '85.10%', 'cover': '0.00%', 'empty': '0.00%', 'sand': '14.90%'}
+Total: 2
+Right: 1
+Wrong: 1
+Acc: 50.00%
+C:\Users\thfgi\Desktop\test_aggr\KakaoTalk_20260211_095905662.png	label: test_aggr	Pred: sand (99.89%)	All: {'25mm': '0.10%', 'cover': '0.00%', 'empty': '0.01%', 'sand': '99.89%'}
+Total: 1
+Right: 0
+Wrong: 1
+Acc: 0.00%
+Total: 1
+Right: 1
+Wrong: 0
+Acc: 100.00%
